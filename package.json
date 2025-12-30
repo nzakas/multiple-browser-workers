@@ -1,0 +1,19 @@
+{
+  "name": "wrangler-browsers",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "wrangler dev -c worker1/wrangler.jsonc -c worker2/wrangler.jsonc"
+  },
+  "workspaces": [
+    "worker1/",
+    "worker2/"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+        "wrangler": "^4.54.0"
+  }
+}
